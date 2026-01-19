@@ -1,0 +1,102 @@
+html,body {
+    height:100%;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: aqua;
+}
+header{
+    background-color: blue;
+    padding: 20px;
+    text-align: center;
+    color: aqua;
+}
+nav ul{
+    list-style: none;
+    padding: 0;
+
+}
+nav ul li{
+    display: inline;
+    margin: 0 10px;
+
+}
+nav ul li a{
+    text-decoration: none;
+    color: aqua;
+}
+nav ul li a:hover{
+    color: pink;
+}
+main{
+    flex:1;
+    padding: 20px;
+
+}
+.hero{
+    text-align: center;
+    color: blue;
+}
+.btn{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: hotpink;
+    color:pink;
+    text-decoration: none;
+}
+.btn:hover{
+    background-color: deeppink;
+
+}
+.usluge{
+    display: flex;
+    justify-content: center;
+
+}
+.usluga{
+    border: 1px solid blue;
+    padding: 15px;
+    margin: 10px;
+}
+.usluga .slika{
+    height: 150px;
+    width: 250px;
+}
+.usluga:hover{
+    margin-top: -10px;
+}
+form{
+    max-width: 300px;
+    margin: auto;
+}
+input, textarea{
+    width: 100%;
+    margin-bottom: 10px;
+}
+footer{
+    background-color: blue;
+    color: aqua;
+    text-align: center;
+    padding: 15px;
+}
+.drMreze a{
+    margin: 0 10px;
+    color: pink;
+    text-decoration: none;
+}
+.drMreze a:hover{
+    text-decoration: underline;
+}
+@media (max-width:760px) {
+    nav ul li{
+        display: block;
+        margin: 10px 0;
+    }
+    .usluge{
+        flex-direction: column;
+        align-items: center;
+    }
+}
